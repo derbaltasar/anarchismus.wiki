@@ -1,4 +1,4 @@
-1. Definition
+1. [Definition](https://github.com/derbaltasar/anarchismus/wiki/Definition)
 
 2. Referendum-System
 
