@@ -1,2 +1,2 @@
-* [Home ‐ Crypto‐Anarchism](Seite_1.md)
-* [Definition](Seite_2.md)
+* [Home ‐ Crypto‐Anarchism](Home ‐ Crypto‐Anarchism)
+* [Definition](Definition)
