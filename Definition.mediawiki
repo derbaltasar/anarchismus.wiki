@@ -1,0 +1,6 @@
+Crypto-Anarchism is of course Anarchism in the first place, which denies that humans having power over humans. Every type of oppression is not accepted. It is a real democracy based on a free market.
+
+Real democracy means power to the people, not from the people.
+
+Crypto-Anarchism would be based on a Blockchain providing a "smart contract / Dapp / Decentralized Autonomous Organisation" to regulate the voting rights, who has the knowledge to vote, who is a vote-admin and who's votes he actually administrate of how much in maximum (which should also be sized by a vote, default:0?) and of which knowledge categorization, voting outcomes, voting rules, and so on.
+
