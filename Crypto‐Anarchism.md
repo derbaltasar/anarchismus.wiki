@@ -10,7 +10,7 @@
 
 2.2.1. Knowledge
 
-2.2.1.1. Categorizes
+2.2.1.1. Categories
 
 2.2.2. Vote-Administration
 
